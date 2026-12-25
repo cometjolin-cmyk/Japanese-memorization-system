@@ -123,7 +123,7 @@
 
 1. **安裝相依套件**：
    ```bash
-   npm install
+   npm install --legacy-peer-deps
    ```
 
 2. **啟動本機開發伺服器**：
